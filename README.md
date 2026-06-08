@@ -1,56 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=rarexv&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=32&desc=rare%20%7C%20developer%20%2F%20reverse%20engineer&descAlignY=55&descSize=18"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=800&color=FF4444&center=true&vCenter=true&random=false&width=600&height=50&lines=low-level+C%2FC%2B%2B+developer;reverse+engineer+%26+memory+hacking;windows+internals+enthusiast;building+tools+that+go+deeper" alt="Typing SVG" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a0000,100:ff0000&height=200&section=header&text=rarexv&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=rare%20%E2%80%A2%20developer%20%2F%20reverse%20engineer&descAlignY=58&descSize=17&descColor=cccccc"/>
 
 <br/>
 
-```
-╔══════════════════════════════════════════════════════════════════╗
-║                                                                  ║
-║   ██████╗  █████╗ ██████╗ ███████╗██╗  ██╗██╗   ██╗            ║
-║   ██╔══██╗██╔══██╗██╔══██╗██╔════╝╚██╗██╔╝██║   ██║            ║
-║   ██████╔╝███████║██████╔╝█████╗   ╚███╔╝ ██║   ██║            ║
-║   ██╔══██╗██╔══██║██╔══██╗██╔══╝   ██╔██╗ ╚██╗ ██╔╝            ║
-║   ██║  ██║██║  ██║██║  ██║███████╗██╔╝ ██╗ ╚████╔╝             ║
-║   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝  ╚═══╝              ║
-║                                                                  ║
-╚══════════════════════════════════════════════════════════════════╝
-```
-
-<br/>
-
-<div align="center">
-
-```bash
-┌──(rarexv㉿kali)-[~]
-└─$ cat /etc/rarexv/profile.txt
-
-  ╭─────────────────────────────────────────────────╮
-  │  name     →  rare                               │
-  │  role     →  developer / reverse engineer       │
-  │  focus    →  low-level, memory, windows         │
-  │  langs    →  C / C++ / C# / Java / JS / TS      │
-  │  tools    →  ImGui · DirectX · Win32 · x64dbg   │
-  │  status   →  [ ██████████░░░░░░ ] always coding │
-  ╰─────────────────────────────────────────────────╯
-
-┌──(rarexv㉿kali)-[~]
-└─$ cat skills.md
-
-  [★] Memory Hacking & Game Tools
-  [★] Reverse Engineering & Binary Analysis
-  [★] Windows Internals / Win32 API
-  [★] Low-Level C/C++ Development
-  [★] Software Development (Web & Desktop)
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=FF3333&center=true&vCenter=true&width=550&height=40&lines=low-level+C%2FC%2B%2B+developer;reverse+engineering+%26+memory+hacking;windows+internals+%7C+game+tools;team+xv+%E2%80%94+we+go+deeper" alt="Typing SVG" />
 
 </div>
 
@@ -58,11 +12,47 @@
 
 <div align="center">
 
-## `{ languages }`
+<table>
+<tr>
+<td align="center" width="50%">
+
+**about me**
+```
+name   →  rare
+handle →  rarexv
+focus  →  low-level / windows
+team   →  XV
+status →  always building
+```
+
+</td>
+<td align="center" width="50%">
+
+**currently**
+```
+language  →  C / C++
+project   →  memory tools
+learning  →  deeper internals
+vibe      →  [ ████████░░ ] 80%
+```
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+**`languages`**
 
 <img src="https://skillicons.dev/icons?i=cpp,c,cs,java,js,ts&theme=dark&perline=6" />
 
-## `{ tools & platforms }`
+<br/><br/>
+
+**`tools & env`**
 
 <img src="https://skillicons.dev/icons?i=windows,visualstudio,vscode,git,github&theme=dark&perline=5" />
 
@@ -72,53 +62,45 @@
 
 <div align="center">
 
-## `{ stats }`
+**`stats`**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rarexv&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=ff4444&icon_color=ff4444&text_color=ffffff&bg_color=0d1117"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=rarexv&theme=tokyonight&hide_border=true&background=0D1117&ring=ff4444&fire=ff4444&currStreakLabel=ff4444"/>
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=rarexv&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff3333&icon_color=ff3333&text_color=c9d1d9&count_private=true&include_all_commits=true"/>
+<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rarexv&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff3333&text_color=c9d1d9&langs_count=6"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=rarexv&theme=tokyonight&hide_border=true&background=0D1117&ring=FF3333&fire=FF3333&currStreakLabel=FF3333&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=ffffff&sideNums=ffffff"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+**`activity`**
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rarexv&bg_color=0d1117&color=ff3333&line=ff3333&point=ffffff&area=true&area_color=ff000030&hide_border=true"/>
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,100:1a0000&height=80&text=TEAM%20XV&fontSize=32&fontColor=ff3333&fontAlign=50&fontAlignY=50&desc=elite%20developer%20collective&descSize=13&descColor=888888&descAlignY=75"/>
 
 <br/><br/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rarexv&theme=tokyonight&hide_border=true&layout=compact&bg_color=0d1117&title_color=ff4444&text_color=ffffff"/>
+[![Discord](https://img.shields.io/badge/JOIN_TEAM_XV-ff3333?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d0d0d)](https://discord.gg/rxv)
+&nbsp;
+![Visitors](https://komarev.com/ghpvc/?username=rarexv&color=ff3333&style=for-the-badge&label=VISITORS&abbreviated=true)
 
 </div>
 
 <br/>
 
 <div align="center">
-
-## `{ activity }`
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rarexv&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=ff4444&line=ff4444&point=ffffff"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-## `{ trophies }`
-
-<img src="https://github-profile-trophy.vercel.app/?username=rarexv&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=4"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-## `{ contact }`
-
-[![Discord](https://img.shields.io/badge/JOIN_MY_SERVER-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d1117)](https://discord.gg/rxv)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=rarexv&color=ff4444&style=for-the-badge&label=PROFILE+VIEWS)
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,50:1a0000,100:0d0d0d&height=120&section=footer&animation=fadeIn"/>
 </div>
