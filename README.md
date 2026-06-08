@@ -64,12 +64,16 @@ vibe      →  [ ████████░░ ] 80%
 
 **`stats`**
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=rarexv&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff3333&icon_color=ff3333&text_color=c9d1d9&count_private=true&include_all_commits=true"/>
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rarexv&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff3333&text_color=c9d1d9&langs_count=6"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rarexv&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rarexv&theme=tokyonight"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=rarexv&theme=tokyonight&hide_border=true&background=0D1117&ring=FF3333&fire=FF3333&currStreakLabel=FF3333&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=ffffff&sideNums=ffffff"/>
+
+<br/>
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rarexv&theme=tokyonight"/>
 
 </div>
 
